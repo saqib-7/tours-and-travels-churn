@@ -1,0 +1,3 @@
+Use all classification algorithms and choose the best one.(minimum 3)
+
+Use K-Fold validation.
